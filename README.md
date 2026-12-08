@@ -17,17 +17,17 @@ links.js의 url에 공개 공유 링크를 넣으면 자료 열기 버튼이 나
 
 2026-12-09 한국 시간 기준 README, PR 본문, 커밋 작성자와 변경 코드를 대조했습니다. GitHub chj0522 및 최현준 작성 기록만 개인 기여로 정리했습니다.
 
-공IN 회원/운영 앱은 한 프로젝트, FITPICK 회원/관리자 앱은 한 프로젝트로 묶었습니다. FITPICK 관리자 앱은 프로젝트 구성으로만 설명합니다. 기간은 기본 브랜치에서 확인된 커밋 기록 범위이며 실제 계약상 개발 일정과 다를 수 있습니다. 개인 기여 기간을 따로 표시했습니다. 공IN 10월 19일 기록은 .gitignore 변경입니다.
+공IN 중개사 회원/운영 앱은 한 프로젝트, FITPICK 회원/관리자 앱은 한 프로젝트로 묶었습니다. FITPICK 관리자 앱은 프로젝트 구성으로만 설명합니다. 기간은 기본 브랜치에서 확인된 커밋 기록 범위이며 실제 계약상 개발 일정과 다를 수 있습니다. 개인 기여 기간을 따로 표시했습니다. 공IN 중개사 10월 19일 기록은 .gitignore 변경입니다.
 
 학력·교육·수상·자격·사용 가능 언어와 기술은 사용자 제공 내용을 반영했으며 졸업/수료 예정 상태를 유지했습니다. 수상을 특정 프로젝트에 임의 연결하지 않았습니다.
 
 ### 근거
 
-- [공IN 회원정보 PR #32](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/32)
-- [공IN 출전 명단 PR #35](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/35)
-- [공IN 화면 V3 PR #37](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/37)
-- [공IN 대관 필터 PR #40](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/40)
-- [공IN 운영 품의·결재 PR #20](https://github.com/Aizeromall/Bootcamp_Gongin_Admin/pull/20)
+- [공IN 중개사 회원정보 PR #32](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/32)
+- [공IN 중개사 출전 명단 PR #35](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/35)
+- [공IN 중개사 화면 V3 PR #37](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/37)
+- [공IN 중개사 대관 필터 PR #40](https://github.com/Aizeromall/Bootcamp_Gongin_User/pull/40)
+- [공IN 중개사 운영 품의·결재 PR #20](https://github.com/Aizeromall/Bootcamp_Gongin_Admin/pull/20)
 - [FITPICK SQLite PR #6](https://github.com/shjj8769/Bootcamp_user/pull/6)
 - [FITPICK 화면·라우터 PR #10](https://github.com/shjj8769/Bootcamp_user/pull/10)
 - [약식 Memory Agent 추가 커밋](https://github.com/hs-ce-21-wyj/yak-sik/commit/012475fce507f67fa1befe0f7ae3d512c62a2041)
